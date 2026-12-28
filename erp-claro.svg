@@ -4,7 +4,7 @@
 <text x="101" y="55.0" font-size="14" font-weight="400" fill="#59636e">React + Vite</text>
 <rect x="439" y="1" width="200" height="74" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
 <text x="539" y="34.0" font-size="15.5" font-weight="600" fill="#1f2328">PostgreSQL</text>
-<text x="539" y="55.0" font-size="14" font-weight="400" fill="#59636e">66 modelos de datos</text>
+<text x="539" y="55.0" font-size="14" font-weight="400" fill="#59636e">base de datos</text>
 <path d="M207 38.0H245m-6 -5l6 5l-6 5" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M393 38.0H431m-6 -5l6 5l-6 5" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1" y="99" width="200" height="74" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>

@@ -8,10 +8,10 @@
 
 Contabilidad, facturación electrónica, viajes, flota, personal y clientes en un solo sistema. La oficina lo usa desde la web y los choferes desde una app móvil.
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="erp-oscuro.svg">
   <img src="erp-claro.svg" width="640" alt="La web de la oficina, la app de choferes y un asistente de IA usan una misma API, que se conecta con PostgreSQL, la facturación electrónica y la lectura de documentos con IA">
-</picture>
+</picture></p>
 
 | 42.000 | 291 | 66 |
 |:---:|:---:|:---:|
