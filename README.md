@@ -8,15 +8,10 @@
 
 Contabilidad, facturación electrónica, viajes, flota, personal y clientes en un solo sistema. La oficina lo usa desde la web y los choferes desde una app móvil.
 
-```mermaid
-flowchart LR
-  W["Web de la oficina<br/>React + Vite"] --> A
-  M["App de choferes<br/>React Native + Expo"] --> A
-  I["Asistente de IA<br/>servidor MCP"] --> A
-  A["API<br/>Node.js + Express + Prisma"] --> D[("PostgreSQL")]
-  A --> F["Facturación<br/>electrónica"]
-  A --> O["Lectura de documentos<br/>con IA"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="erp-oscuro.svg">
+  <img src="erp-claro.svg" width="640" alt="La web de la oficina, la app de choferes y un asistente de IA usan una misma API, que se conecta con PostgreSQL, la facturación electrónica y la lectura de documentos con IA">
+</picture>
 
 | 42.000 | 291 | 66 |
 |:---:|:---:|:---:|
@@ -41,7 +36,7 @@ Dos platos con scratch, sincronización, efectos al ritmo, grabación y soporte 
 
 Programo con asistentes de IA y les exijo las mismas pruebas que al resto del código. Para Mezcla le pedí siete módulos a un modelo que corre en mi computadora: tres pasaron todas las pruebas y los otros cuatro los reemplacé.
 
-| | |
+| Área | Herramientas |
 |---|---|
 | **Web** | React, TypeScript, Vite, Tailwind CSS |
 | **Servidor** | Node.js, Express, Prisma, PostgreSQL |
